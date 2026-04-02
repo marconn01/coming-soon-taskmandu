@@ -1,0 +1,41 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#F8FCFB"/>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="156" cy="136" r="148" fill="url(#orbA)"/>
+  <circle cx="1026" cy="104" r="182" fill="url(#orbB)"/>
+  <circle cx="1014" cy="520" r="220" fill="url(#orbC)"/>
+  <rect x="88" y="98" width="1024" height="434" rx="40" fill="white" fill-opacity="0.8" stroke="#D9ECE8" stroke-width="2"/>
+  <rect x="128" y="140" width="70" height="70" rx="20" fill="#1FA79B"/>
+  <path d="M153.281 159H179.594V167.27H170.334V192H161.055V167.27H151.795L153.281 159Z" fill="white"/>
+  <text x="222" y="186" fill="#101919" font-family="Nunito, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.04em">task<tspan fill="#1FA79B">mandu</tspan></text>
+  <text x="128" y="296" fill="#101919" font-family="Nunito, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-0.05em">Trusted local help,</text>
+  <text x="128" y="375" fill="#167D74" font-family="Nunito, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-0.05em">almost here.</text>
+  <text x="128" y="442" fill="#4B5B59" font-family="Urbanist, Arial, sans-serif" font-size="28" font-weight="500">Taskmandu is coming soon to Kathmandu Valley with trusted help for</text>
+  <text x="128" y="480" fill="#4B5B59" font-family="Urbanist, Arial, sans-serif" font-size="28" font-weight="500">cleaning, moving, repairs, errands, and everyday home tasks.</text>
+  <rect x="796" y="174" width="244" height="52" rx="26" fill="#103A37"/>
+  <text x="838" y="207" fill="#8DEFE4" font-family="Urbanist, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0.15em">COMING SOON</text>
+  <rect x="796" y="260" width="256" height="58" rx="22" fill="#E6F8F4"/>
+  <text x="830" y="297" fill="#173533" font-family="Urbanist, Arial, sans-serif" font-size="24" font-weight="700">Kathmandu Valley first</text>
+  <rect x="796" y="338" width="210" height="58" rx="22" fill="#FFFFFF" stroke="#D9ECE8" stroke-width="2"/>
+  <text x="830" y="375" fill="#173533" font-family="Urbanist, Arial, sans-serif" font-size="24" font-weight="700">Launch updates</text>
+  <rect x="796" y="416" width="178" height="58" rx="22" fill="#FFFFFF" stroke="#D9ECE8" stroke-width="2"/>
+  <text x="830" y="453" fill="#173533" font-family="Urbanist, Arial, sans-serif" font-size="24" font-weight="700">Local-first</text>
+  <defs>
+    <linearGradient id="bg" x1="132" y1="20" x2="1060" y2="608" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDFFFE"/>
+      <stop offset="1" stop-color="#F3FCFA"/>
+    </linearGradient>
+    <radialGradient id="orbA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(156 136) rotate(90) scale(148)">
+      <stop stop-color="#96F4E7" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#96F4E7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1026 104) rotate(90) scale(182)">
+      <stop stop-color="#6DDDD0" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#6DDDD0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbC" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1014 520) rotate(90) scale(220)">
+      <stop stop-color="#1FA79B" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#1FA79B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
